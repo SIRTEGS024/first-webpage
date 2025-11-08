@@ -1,0 +1,27 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box{
+  width: 150px;
+  height: 150px;
+  border: solid 2px black;
+}
+#container{
+  background-color: lightgreen;
+  height: 100vh;
+  display: flex;
+  /* flex-direction: column; */
+  /* gap: 20px; */
+  /* justify-content: center; */
+  /* align-items: start; */
+  flex-wrap: wrap;
+  /* column-gap: 30px;
+  row-gap: 10px; */
+  /* align-content: space-evenly; */
+}
+#box3{
+  order: -1;
+  align-self: flex-end;
+}
